@@ -118,3 +118,28 @@
   color: var(--muted);
 }
 .timeline--compact .row__date { padding-top: 3px; }
+
+/* Supporting-document links */
+.doc-link, .doc-pill {
+  display: inline-flex;
+  align-items: center;
+  min-height: 36px;
+  font-size: 14px;
+  font-weight: 500;
+}
+.doc-link { gap: 7px; }
+.doc-pill {
+  gap: 6px;
+  padding: 0 14px;
+  border-radius: 999px;
+  border: 1px solid var(--border-strong);
+}
+.doc-pill:hover { border-color: var(--accent); }
+.doc-link:focus-visible, .doc-pill:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 3px;
+  border-radius: 6px;
+}
+.doc-wrap { margin-top: 8px; }
+.card__doc { padding-top: 12px; border-top: 1px solid var(--border); }
+.extras .doc-pills { flex-direction: row; flex-wrap: wrap; gap: 10px; }
