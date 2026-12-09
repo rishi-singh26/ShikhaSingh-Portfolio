@@ -1,0 +1,169 @@
+/* Page sections, in document order. */
+
+/* Header */
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  background: var(--nav-bg);
+  -webkit-backdrop-filter: saturate(180%) blur(14px);
+  backdrop-filter: saturate(180%) blur(14px);
+  border-bottom: 1px solid var(--border);
+}
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 24px;
+  padding-block: 14px;
+}
+.brand,
+.brand:hover {
+  color: var(--fg);
+  font-family: var(--serif);
+  font-size: 26px;
+  line-height: 1;
+  letter-spacing: -0.01em;
+}
+.site-nav__links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 4px 28px;
+  font-size: 14px;
+}
+.nav-link { color: var(--muted); }
+.nav-link:hover { color: var(--fg); }
+
+/* Hero */
+.hero { position: relative; overflow: hidden; }
+.hero__mark {
+  position: absolute;
+  top: 40px;
+  right: max(-80px, calc(50% - 620px));
+  width: 400px;
+  height: 640px;
+  opacity: var(--mark-opacity);
+  pointer-events: none;
+}
+.hero__content {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-block: 128px 104px;
+}
+.hero__title {
+  max-width: 860px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(48px, 7vw, 92px);
+  line-height: 1.02;
+  letter-spacing: -0.025em;
+}
+.hero__title em { color: var(--accent); }
+.hero__lead {
+  max-width: 560px;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+.hero__actions { padding-top: 4px; }
+.facts {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 24px 40px;
+  max-width: 900px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.facts .label { margin-bottom: 6px; }
+.facts__value { font-size: 15px; font-weight: 500; }
+
+/* Shared section frame */
+.section {
+  border-top: 1px solid var(--border);
+  scroll-margin-top: 72px;
+}
+.section__inner {
+  display: flex;
+  flex-direction: column;
+  gap: 48px;
+  padding-block: 104px;
+}
+.section__header { display: flex; flex-direction: column; gap: 14px; }
+.section__title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: 48px;
+  line-height: 1.06;
+  letter-spacing: -0.01em;
+}
+
+/* Experience */
+.role { gap: 16px; }
+.role__title {
+  margin-bottom: 6px;
+  font-size: 20px;
+  line-height: 1.4;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.role__title .muted { font-weight: 400; }
+
+/* Conferences */
+.talk { gap: 10px; }
+.talk__title { font-size: 18px; line-height: 1.45; font-weight: 500; }
+.talk__venues {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-size: 14px;
+  color: var(--muted);
+}
+.talk__venues span { color: var(--accent); font-weight: 500; }
+.extras { gap: 16px 48px; }
+.extras .label { padding-top: 4px; }
+.extras .row__body { gap: 12px; font-size: 15px; }
+
+/* Credentials */
+.credentials {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 48px;
+}
+.credentials__column { display: flex; flex-direction: column; gap: 18px; }
+.credentials__name { font-weight: 600; }
+.credentials__column .credentials__name + .note { margin-top: 2px; }
+.memberships { display: flex; flex-direction: column; gap: 8px; }
+.memberships span { font-size: 14px; }
+
+/* Contact */
+.contact__inner { gap: 24px; padding-block: 120px; }
+.contact__title {
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(44px, 6vw, 72px);
+  line-height: 1.02;
+  letter-spacing: -0.02em;
+}
+.contact__title em { color: var(--accent); }
+.contact__lead { max-width: 520px; font-size: 18px; color: var(--muted); }
+.contact__actions { padding-top: 8px; }
+.contact__location { margin-top: 8px; }
+
+/* Footer */
+.site-footer { border-top: 1px solid var(--border); }
+.site-footer__inner {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  padding-block: 28px;
+  font-size: 13px;
+  color: var(--muted);
+}
+.site-footer__links { display: flex; flex-wrap: wrap; gap: 24px; }

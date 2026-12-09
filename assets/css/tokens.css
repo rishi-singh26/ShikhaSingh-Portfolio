@@ -1,0 +1,39 @@
+/* Design tokens: dark by default, light when the system asks for it. */
+:root {
+  color-scheme: dark light;
+
+  --bg: #171715;
+  --nav-bg: rgba(23, 23, 21, 0.8);
+  --surface: #1f1f1c;
+  --border: #2e2d29;
+  --border-strong: #45443d;
+  --fg: #ecebe6;
+  --muted: #9a9890;
+  --accent: #4ade80;
+  --accent-hover: #86efac;
+  --on-accent: #171715;
+  --chip: rgba(74, 222, 128, 0.10);
+  --mark-opacity: 0.11;
+
+  --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
+  --sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif;
+  --mono: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, Courier, monospace;
+}
+
+/* The two colours below are repeated in assets/images/caduceus.svg (--bg, --accent). */
+@media (prefers-color-scheme: light) {
+  :root {
+    --bg: #fafaf7;
+    --nav-bg: rgba(250, 250, 247, 0.82);
+    --surface: #f3f2ed;
+    --border: #e4e2da;
+    --border-strong: #cfccc2;
+    --fg: #161614;
+    --muted: #5c5b55;
+    --accent: #15803d;
+    --accent-hover: #166534;
+    --on-accent: #ffffff;
+    --chip: rgba(21, 128, 61, 0.08);
+    --mark-opacity: 0.13;
+  }
+}
