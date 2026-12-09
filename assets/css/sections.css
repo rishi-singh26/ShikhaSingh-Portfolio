@@ -10,12 +10,11 @@
   backdrop-filter: saturate(180%) blur(14px);
   border-bottom: 1px solid var(--border);
 }
-.site-nav {
+.site-header__inner {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  justify-content: space-between;
-  gap: 12px 24px;
+  gap: 12px 28px;
   padding-block: 14px;
 }
 .brand,
@@ -26,14 +25,19 @@
   line-height: 1;
   letter-spacing: -0.01em;
 }
-.site-nav__links {
+.site-nav {
   display: flex;
   flex-wrap: wrap;
-  align-items: center;
   gap: 4px 28px;
+  margin-left: auto;
   font-size: 14px;
 }
-.nav-link { color: var(--muted); }
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  min-height: 32px;
+  color: var(--muted);
+}
 .nav-link:hover { color: var(--fg); }
 
 /* Hero */
@@ -167,3 +171,26 @@
   color: var(--muted);
 }
 .site-footer__links { display: flex; flex-wrap: wrap; gap: 24px; }
+
+/* Small screens: links get their own scrollable row so the sticky header stays short. */
+@media (max-width: 720px) {
+  .container { padding-inline: 20px; }
+  .site-header__inner {
+    justify-content: space-between;
+    gap: 8px 12px;
+    padding-block: 12px 0;
+  }
+  .site-nav {
+    order: 1;
+    flex: 0 0 100%;
+    flex-wrap: nowrap;
+    gap: 24px;
+    overflow-x: auto;
+    white-space: nowrap;
+    border-top: 1px solid var(--border);
+    scrollbar-width: none;
+  }
+  .nav-link { min-height: 44px; }
+  .site-nav .nav-link:focus-visible { outline-offset: -2px; }
+  .section { scroll-margin-top: 108px; }
+}

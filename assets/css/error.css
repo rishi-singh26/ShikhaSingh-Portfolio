@@ -1,0 +1,75 @@
+/* 404 page. Builds on tokens, base, components and sections. */
+
+.page--error {
+  display: flex;
+  flex-direction: column;
+}
+
+.error-page {
+  position: relative;
+  overflow: hidden;
+  flex: 1 0 auto;
+  display: flex;
+  align-items: center;
+}
+
+/* Reuses .hero__mark, but centred vertically in the taller page body. */
+.error-page__mark {
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.error-page__content {
+  position: relative;
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1184px;
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+  padding-block: 120px;
+}
+
+.error-page__title {
+  max-width: 760px;
+  font-family: var(--serif);
+  font-weight: 400;
+  font-size: clamp(56px, 8vw, 112px);
+  line-height: 1;
+  letter-spacing: -0.025em;
+}
+.error-page__title em { color: var(--accent); }
+
+.error-page__lead {
+  max-width: 520px;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
+.error-page__actions { padding-top: 4px; }
+
+.suggestions {
+  max-width: 900px;
+  margin-top: 40px;
+  padding-top: 28px;
+  border-top: 1px solid var(--border);
+}
+.suggestions .label { margin-bottom: 4px; }
+.suggestions__list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 28px;
+  font-size: 15px;
+  font-weight: 500;
+}
+.suggestions__list a {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  min-height: 32px;
+}
+
+@media (max-width: 720px) {
+  .error-page__content { padding-block: 72px; }
+}

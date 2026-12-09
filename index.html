@@ -3,13 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'self'; script-src 'self'; font-src 'self'; img-src 'self'; base-uri 'self'; form-action 'self'">
   <title>Dr. Shikha Singh — Oral &amp; Maxillofacial Surgeon</title>
-  <meta name="description" content="Dr. Shikha Singh, MDS — oral and maxillofacial surgeon trained at SRM Dental College &amp; Hospital, Chennai.">
+  <meta name="description" content="Dr. Shikha Singh, MDS — oral and maxillofacial surgeon in Chennai, trained in trauma, oncology and orthognathic surgery at SRM Dental College &amp; Hospital.">
+  <link rel="canonical" href="https://drshikhasingh.com/">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#171715" media="(prefers-color-scheme: dark)">
   <meta name="theme-color" content="#fafaf7" media="(prefers-color-scheme: light)">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;display=swap" rel="stylesheet">
+
+  <!-- Link previews -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://drshikhasingh.com/">
+  <meta property="og:title" content="Dr. Shikha Singh — Oral &amp; Maxillofacial Surgeon">
+  <meta property="og:description" content="Oral and maxillofacial surgeon in Chennai, trained in trauma, oncology and orthognathic surgery.">
+  <meta property="og:image" content="https://drshikhasingh.com/assets/images/og-poster.png">
+  <meta property="og:image:width" content="1600">
+  <meta property="og:image:height" content="900">
+  <meta property="og:image:alt" content="Dr. Shikha Singh, oral and maxillofacial surgeon, Chennai">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Dr. Shikha Singh — Oral &amp; Maxillofacial Surgeon">
+  <meta name="twitter:description" content="Oral and maxillofacial surgeon in Chennai, trained in trauma, oncology and orthognathic surgery.">
+  <meta name="twitter:image" content="https://drshikhasingh.com/assets/images/og-poster.png">
+  <meta name="twitter:image:alt" content="Dr. Shikha Singh, oral and maxillofacial surgeon, Chennai">
+
+  <link rel="icon" href="assets/favicon/favicon.ico" sizes="48x48">
+  <link rel="icon" href="assets/favicon/favicon.svg" type="image/svg+xml" sizes="any">
+  <link rel="apple-touch-icon" href="assets/favicon/apple-touch-icon.png">
+
+  <link rel="preload" href="assets/fonts/instrument-serif-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/instrument-serif-italic-latin.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="assets/css/tokens.css">
   <link rel="stylesheet" href="assets/css/base.css">
   <link rel="stylesheet" href="assets/css/components.css">
@@ -17,237 +39,246 @@
   <script src="assets/js/main.js" defer></script>
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <header class="site-header">
-    <nav class="container site-nav">
-      <a class="brand" href="#top">Dr. <em>Shikha</em></a>
-      <div class="site-nav__links">
+    <div class="container site-header__inner">
+      <a class="brand" href="#top" aria-label="Dr. Shikha Singh, home">Dr. Shikha</a>
+      <nav class="site-nav" aria-label="Primary">
         <a class="nav-link" href="#experience">Experience</a>
         <a class="nav-link" href="#research">Research</a>
         <a class="nav-link" href="#conferences">Conferences</a>
         <a class="nav-link" href="#credentials">Credentials</a>
-        <a class="btn btn-primary btn--small" href="#contact">Get in touch</a>
-      </div>
-    </nav>
+      </nav>
+      <a class="btn btn-primary btn--small" href="#contact">Get in touch</a>
+    </div>
   </header>
 
-  <!-- Hero -->
-  <section id="top" class="hero">
-    <img class="hero__mark" src="assets/images/caduceus.svg" alt="" width="400" height="640">
-    <div class="container hero__content">
-      <p class="eyebrow">Oral &amp; Maxillofacial Surgeon · Chennai</p>
-      <h1 class="hero__title">Hi, I'm Dr. Shikha Singh. <span class="muted">I'm an oral and</span> <em>maxillofacial surgeon.</em></h1>
-      <p class="hero__lead">MDS from SRM Dental College &amp; Hospital, Chennai. I'm interested in clinical care, teaching and research.</p>
-      <div class="btn-group hero__actions">
-        <a class="btn btn-primary" href="mailto:email@drshikhasingh.com">Get in touch</a>
-        <a class="btn btn-ghost" href="#">Download CV
-          <svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"></path></svg>
-        </a>
-      </div>
-      <div class="facts">
-        <div>
-          <p class="label">Trained at</p>
-          <p class="facts__value">SRM Dental College &amp; Hospital</p>
-        </div>
-        <div>
-          <p class="label">Focus</p>
-          <p class="facts__value">Trauma · Oncology · Orthognathic</p>
-        </div>
-        <div>
-          <p class="label">Registration</p>
-          <p class="facts__value">54596 A · Karnataka</p>
-        </div>
-      </div>
-    </div>
-  </section>
+  <main id="main">
 
-  <!-- 01 Experience -->
-  <section id="experience" class="section">
-    <div class="container section__inner">
-      <div class="section__header">
-        <p class="eyebrow">01 — Experience</p>
-        <h2 class="section__title">Clinical <em>experience</em></h2>
+    <!-- Hero -->
+    <section id="top" class="hero" aria-labelledby="top-title">
+      <img class="hero__mark" src="assets/images/caduceus.svg" alt="" width="400" height="640">
+      <div class="container hero__content">
+        <p class="eyebrow">Oral &amp; Maxillofacial Surgeon · Chennai</p>
+        <h1 id="top-title" class="hero__title">Hi, I'm Dr. Shikha Singh. <span class="muted">I'm an oral and</span> <em>maxillofacial surgeon.</em></h1>
+        <p class="hero__lead">MDS from SRM Dental College &amp; Hospital, Chennai. I'm interested in clinical care, teaching and research.</p>
+        <div class="btn-group hero__actions">
+          <!--email_off--><a class="btn btn-primary" href="mailto:email@drshikhasingh.com">Get in touch</a><!--/email_off-->
+          <!-- Re-enable once the CV PDF exists (and point href at it):
+          <a class="btn btn-ghost" href="#">Download CV
+            <svg aria-hidden="true" focusable="false" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v12M6 11l6 6 6-6M5 20h14"></path></svg>
+          </a>
+          -->
+        </div>
+        <dl class="facts">
+          <div>
+            <dt class="label">Trained at</dt>
+            <dd class="facts__value">SRM Dental College &amp; Hospital</dd>
+          </div>
+          <div>
+            <dt class="label">Focus</dt>
+            <dd class="facts__value">Trauma · Oncology · Orthognathic</dd>
+          </div>
+          <div>
+            <dt class="label">Registration</dt>
+            <dd class="facts__value">54596 A · Karnataka</dd>
+          </div>
+        </dl>
       </div>
-      <div class="timeline">
-        <div class="row">
-          <p class="row__aside row__date">2023 — 2026</p>
-          <div class="row__body role">
+    </section>
+
+    <!-- 01 Experience -->
+    <section id="experience" class="section" aria-labelledby="experience-title">
+      <div class="container section__inner">
+        <div class="section__header">
+          <p class="eyebrow" aria-hidden="true">01 — Experience</p>
+          <h2 id="experience-title" class="section__title">Clinical <em>experience</em></h2>
+        </div>
+        <ol class="timeline">
+          <li class="row">
+            <p class="row__aside row__date">2023 — 2026</p>
+            <div class="row__body role">
+              <div>
+                <h3 class="role__title">Postgraduate Resident <span class="muted">at</span> <span class="accent">SRM Dental College &amp; Hospital</span></h3>
+                <p class="muted">Department of Oral and Maxillofacial Surgery, Ramapuram, Chennai. Trained under Dr. Krishnakumar Raja V. B. (Professor and Head) and Dr. Shanmugasundaram (Professor).</p>
+              </div>
+              <ul class="chip-list" aria-label="Areas of training">
+                <li class="chip">Maxillofacial trauma</li>
+                <li class="chip">Pathology &amp; oncology</li>
+                <li class="chip">Orthognathic surgery</li>
+                <li class="chip">TMJ disorders</li>
+                <li class="chip">Cleft &amp; craniofacial surgery</li>
+                <li class="chip">Implants</li>
+                <li class="chip">Emergency &amp; on-call duties</li>
+              </ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="row__aside row__date">1 month</p>
+            <div class="row__body role">
+              <div>
+                <h3 class="role__title">Clinical Posting <span class="muted">at</span> <span class="accent">Regional Cancer Centre</span></h3>
+                <p class="muted">Thiruvananthapuram, Kerala.</p>
+              </div>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 02 Research -->
+    <section id="research" class="section" aria-labelledby="research-title">
+      <div class="container section__inner">
+        <div class="section__header">
+          <p class="eyebrow" aria-hidden="true">02 — Research</p>
+          <h2 id="research-title" class="section__title">Research &amp; <em>publications</em></h2>
+        </div>
+        <ul class="card-grid">
+          <li class="card">
+            <div class="card__header">
+              <p class="label">Library Dissertation</p>
+              <span class="badge badge--active">In production</span>
+            </div>
+            <h3 class="card__title">Sports-Related Dentofacial Injuries</h3>
+            <p class="note">National Journal of Maxillofacial Surgery · 2026</p>
+          </li>
+          <li class="card">
+            <div class="card__header">
+              <p class="label">Thesis</p>
+              <span class="badge badge--pending">Under review</span>
+            </div>
+            <h3 class="card__title">Role of Ultrasonography and Lateral Cephalometry in Early Diagnosis of Obstructive Sleep Apnoea Among Systemic Hypertensive Patients: A Case-Control Study</h3>
+            <p class="note">SRM Dental College &amp; Hospital · 2026</p>
+          </li>
+          <li class="card">
+            <div class="card__header">
+              <p class="label">Case Report</p>
+              <span class="badge badge--pending">Under review</span>
+            </div>
+            <h3 class="card__title">Impact of Anterior Nasal Spine Fracture on Nasolabial Form and Function: A Case Report with Review of Literature</h3>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 03 Conferences -->
+    <section id="conferences" class="section" aria-labelledby="conferences-title">
+      <div class="container section__inner">
+        <div class="section__header">
+          <p class="eyebrow" aria-hidden="true">03 — Conferences</p>
+          <h2 id="conferences-title" class="section__title">Papers &amp; <em>presentations</em></h2>
+        </div>
+        <ol class="timeline timeline--compact">
+          <li class="row">
+            <p class="row__aside row__date">2025</p>
+            <div class="row__body talk">
+              <h3 class="talk__title">Accidental displacement of a root fragment into the lingual pouch: A surgeon's nightmare</h3>
+              <ul class="talk__venues">
+                <li><span>Poster</span> · AOMSI Conference 2025, Vizag</li>
+                <li><span>Poster</span> · CAPECON AOMSI State Conference 2025, Kanyakumari</li>
+              </ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="row__aside row__date">2023 — 2024</p>
+            <div class="row__body talk">
+              <h3 class="talk__title">Evaluation of soft tissue changes following orthognathic surgery using virtual surgical planning</h3>
+              <ul class="talk__venues">
+                <li><span>Paper</span> · AOMSI Conference 2024, Kolkata</li>
+                <li><span>Paper</span> · ACOMS 2023, Chennai</li>
+              </ul>
+            </div>
+          </li>
+          <li class="row">
+            <p class="row__aside row__date">2023</p>
+            <div class="row__body talk">
+              <h3 class="talk__title">Management of post-ankylotic deformity</h3>
+              <ul class="talk__venues">
+                <li><span>Poster</span> · ACOMS 2023, Chennai</li>
+              </ul>
+            </div>
+          </li>
+        </ol>
+        <div class="row extras">
+          <h3 class="row__aside label">Workshops &amp; committees</h3>
+          <ul class="row__body">
+            <li>Pre-conference workshop on oral cancer <span class="muted">— AOMSI Conference 2025, Vizag</span></li>
+            <li>Masterclass on advanced oral cancer <span class="muted">— Sri Ramachandra Dental College and Hospital, Chennai, 2025</span></li>
+            <li>Member, Scientific Organising Committee <span class="muted">— ACOMS 2023</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Credentials -->
+    <section id="credentials" class="section" aria-labelledby="credentials-title">
+      <div class="container section__inner">
+        <div class="section__header">
+          <p class="eyebrow" aria-hidden="true">04 — Credentials</p>
+          <h2 id="credentials-title" class="section__title">Education &amp; <em>credentials</em></h2>
+        </div>
+        <div class="credentials">
+          <div class="credentials__column">
+            <h3 class="label">Education</h3>
             <div>
-              <h3 class="role__title">Postgraduate Resident <span class="muted">at</span> <span class="accent">SRM Dental College &amp; Hospital</span></h3>
-              <p class="muted">Department of Oral and Maxillofacial Surgery, Ramapuram, Chennai. Trained under Dr. Krishnakumar Raja V. B. (Professor and Head) and Dr. Shanmugasundaram (Professor).</p>
+              <p class="credentials__name">MDS, Oral and Maxillofacial Surgery</p>
+              <p class="note">SRM Dental College &amp; Hospital, Chennai · 2023 — 2026</p>
             </div>
-            <div class="chip-list">
-              <span class="chip">Maxillofacial trauma</span>
-              <span class="chip">Pathology &amp; oncology</span>
-              <span class="chip">Orthognathic surgery</span>
-              <span class="chip">TMJ disorders</span>
-              <span class="chip">Cleft &amp; craniofacial surgery</span>
-              <span class="chip">Implants</span>
-              <span class="chip">Emergency &amp; on-call duties</span>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <p class="row__aside row__date">1 month</p>
-          <div class="row__body role">
             <div>
-              <h3 class="role__title">Clinical Posting <span class="muted">at</span> <span class="accent">Regional Cancer Centre</span></h3>
-              <p class="muted">Thiruvananthapuram, Kerala.</p>
+              <p class="credentials__name">BDS</p>
+              <p class="note">Manipal College of Dental Sciences, Mangalore (MAHE) · 2017 — 2022</p>
             </div>
           </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- 02 Research -->
-  <section id="research" class="section">
-    <div class="container section__inner">
-      <div class="section__header">
-        <p class="eyebrow">02 — Research</p>
-        <h2 class="section__title">Research &amp; <em>publications</em></h2>
-      </div>
-      <div class="card-grid">
-        <article class="card">
-          <div class="card__header">
-            <p class="label">Library Dissertation</p>
-            <span class="badge badge--active">In production</span>
-          </div>
-          <h3 class="card__title">Sports-Related Dentofacial Injuries</h3>
-          <p class="note">National Journal of Maxillofacial Surgery · 2026</p>
-        </article>
-        <article class="card">
-          <div class="card__header">
-            <p class="label">Thesis</p>
-            <span class="badge badge--pending">Under review</span>
-          </div>
-          <h3 class="card__title">Role of Ultrasonography and Lateral Cephalometry in Early Diagnosis of Obstructive Sleep Apnoea Among Systemic Hypertensive Patients: A Case-Control Study</h3>
-          <p class="note">SRM Dental College &amp; Hospital · 2026</p>
-        </article>
-        <article class="card">
-          <div class="card__header">
-            <p class="label">Case Report</p>
-            <span class="badge badge--pending">Under review</span>
-          </div>
-          <h3 class="card__title">Impact of Anterior Nasal Spine Fracture on Nasolabial Form and Function: A Case Report with Review of Literature</h3>
-        </article>
-      </div>
-    </div>
-  </section>
-
-  <!-- 03 Conferences -->
-  <section id="conferences" class="section">
-    <div class="container section__inner">
-      <div class="section__header">
-        <p class="eyebrow">03 — Conferences</p>
-        <h2 class="section__title">Papers &amp; <em>presentations</em></h2>
-      </div>
-      <div class="timeline timeline--compact">
-        <div class="row">
-          <p class="row__aside row__date">2025</p>
-          <div class="row__body talk">
-            <h3 class="talk__title">Accidental displacement of a root fragment into the lingual pouch: A surgeon's nightmare</h3>
-            <div class="talk__venues">
-              <p><span>Poster</span> · AOMSI Conference 2025, Vizag</p>
-              <p><span>Poster</span> · CAPECON AOMSI State Conference 2025, Kanyakumari</p>
+          <div class="credentials__column">
+            <h3 class="label">Award</h3>
+            <div>
+              <p class="credentials__name">Winner, Oncology Quiz</p>
+              <p class="note">SIMS Hospital, Chennai. Open to participants from plastic surgery and oral and maxillofacial surgery.</p>
             </div>
           </div>
-        </div>
-        <div class="row">
-          <p class="row__aside row__date">2023 — 2024</p>
-          <div class="row__body talk">
-            <h3 class="talk__title">Evaluation of soft tissue changes following orthognathic surgery using virtual surgical planning</h3>
-            <div class="talk__venues">
-              <p><span>Paper</span> · AOMSI Conference 2024, Kolkata</p>
-              <p><span>Paper</span> · ACOMS 2023, Chennai</p>
-            </div>
-          </div>
-        </div>
-        <div class="row">
-          <p class="row__aside row__date">2023</p>
-          <div class="row__body talk">
-            <h3 class="talk__title">Management of post-ankylotic deformity</h3>
-            <div class="talk__venues">
-              <p><span>Poster</span> · ACOMS 2023, Chennai</p>
-            </div>
+          <div class="credentials__column">
+            <h3 class="label">Memberships &amp; Registration</h3>
+            <ul class="memberships">
+              <li>AOMSI <span class="muted">— SLM5932</span></li>
+              <li>AO CMF</li>
+              <li>AO Recon</li>
+              <li>Dental Council Reg. No. 54596 A <span class="muted">— Karnataka</span></li>
+            </ul>
+            <p class="note">Languages: English, Hindi</p>
           </div>
         </div>
       </div>
-      <div class="row extras">
-        <p class="row__aside label">Workshops &amp; committees</p>
-        <div class="row__body">
-          <p>Pre-conference workshop on oral cancer <span class="muted">— AOMSI Conference 2025, Vizag</span></p>
-          <p>Masterclass on advanced oral cancer <span class="muted">— Sri Ramachandra Dental College and Hospital, Chennai, 2025</span></p>
-          <p>Member, Scientific Organising Committee <span class="muted">— ACOMS 2023</span></p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- 04 Credentials -->
-  <section id="credentials" class="section">
-    <div class="container section__inner">
-      <div class="section__header">
-        <p class="eyebrow">04 — Credentials</p>
-        <h2 class="section__title">Education &amp; <em>credentials</em></h2>
+    <!-- Contact -->
+    <section id="contact" class="section" aria-labelledby="contact-title">
+      <div class="container section__inner contact__inner">
+        <p class="eyebrow">Contact</p>
+        <h2 id="contact-title" class="contact__title">Let's <em>connect.</em></h2>
+        <p class="contact__lead">Open to observerships, academic collaboration and research. The best way to reach me is by email.</p>
+        <div class="btn-group contact__actions">
+          <!--email_off--><a class="btn btn-primary" href="mailto:email@drshikhasingh.com">email@drshikhasingh.com</a><!--/email_off-->
+          <!-- Re-enable once the CV PDF exists (and point href at it):
+          <a class="btn btn-ghost" href="#">Download CV</a>
+          -->
+        </div>
+        <p class="note contact__location">Based in Chennai, Tamil Nadu</p>
       </div>
-      <div class="credentials">
-        <div class="credentials__column">
-          <p class="label">Education</p>
-          <div>
-            <p class="credentials__name">MDS, Oral and Maxillofacial Surgery</p>
-            <p class="note">SRM Dental College &amp; Hospital, Chennai · 2023 — 2026</p>
-          </div>
-          <div>
-            <p class="credentials__name">BDS</p>
-            <p class="note">Manipal College of Dental Sciences, Mangalore (MAHE) · 2017 — 2022</p>
-          </div>
-        </div>
-        <div class="credentials__column">
-          <p class="label">Award</p>
-          <div>
-            <p class="credentials__name">Winner, Oncology Quiz</p>
-            <p class="note">SIMS Hospital, Chennai. Open to participants from plastic surgery and oral and maxillofacial surgery.</p>
-          </div>
-        </div>
-        <div class="credentials__column">
-          <p class="label">Memberships &amp; Registration</p>
-          <div class="memberships">
-            <p>AOMSI <span class="muted">— SLM5932</span></p>
-            <p>AO CMF</p>
-            <p>AO Recon</p>
-            <p>Dental Council Reg. No. 54596 A <span class="muted">— Karnataka</span></p>
-          </div>
-          <p class="note">Languages: English, Hindi</p>
-        </div>
-      </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Contact -->
-  <section id="contact" class="section">
-    <div class="container section__inner contact__inner">
-      <p class="eyebrow">Contact</p>
-      <h2 class="contact__title">Let's <em>connect.</em></h2>
-      <p class="contact__lead">Open to observerships, academic collaboration and research. The best way to reach me is by email.</p>
-      <div class="btn-group contact__actions">
-        <a class="btn btn-primary" href="mailto:email@drshikhasingh.com">email@drshikhasingh.com</a>
-        <a class="btn btn-ghost" href="#">Download CV</a>
-      </div>
-      <p class="note contact__location">Based in Chennai, Tamil Nadu</p>
-    </div>
-  </section>
+  </main>
 
   <footer class="site-footer">
     <div class="container site-footer__inner">
       <p>© 2026 Dr. Shikha Singh</p>
-      <div class="site-footer__links">
+      <nav class="site-footer__links" aria-label="Footer">
         <a class="nav-link" href="#experience">Experience</a>
         <a class="nav-link" href="#research">Research</a>
         <a class="nav-link" href="#conferences">Conferences</a>
         <a class="nav-link" href="#credentials">Credentials</a>
-        <a class="nav-link" href="#top">Back to top ↑</a>
-      </div>
+        <a class="nav-link" href="#top">Back to top <span aria-hidden="true">↑</span></a>
+      </nav>
     </div>
   </footer>
 

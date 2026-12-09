@@ -3,6 +3,7 @@
 /* Mono uppercase labels */
 .eyebrow,
 .label {
+  font-weight: 400;
   font-family: var(--mono);
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -29,6 +30,7 @@
   border-radius: 999px;
   font-size: 15px;
 }
+.btn:focus-visible { border-radius: 999px; }
 .btn-primary {
   padding: 0 26px;
   background: var(--accent);
@@ -51,7 +53,7 @@
   padding: 5px 12px;
   border-radius: 999px;
   background: var(--chip);
-  color: var(--accent);
+  color: var(--chip-fg);
   font-size: 13px;
   font-weight: 500;
 }
@@ -61,7 +63,7 @@
   font-size: 12px;
   font-weight: 500;
 }
-.badge--active  { background: var(--chip); color: var(--accent); }
+.badge--active  { background: var(--chip); color: var(--chip-fg); }
 .badge--pending { border: 1px solid var(--border-strong); color: var(--muted); }
 
 /* Cards */

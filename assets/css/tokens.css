@@ -1,3 +1,19 @@
+/* Self-hosted fonts (Latin subset). */
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/instrument-serif-latin.woff2') format('woff2');
+}
+@font-face {
+  font-family: 'Instrument Serif';
+  font-style: italic;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/instrument-serif-italic-latin.woff2') format('woff2');
+}
+
 /* Design tokens: dark by default, light when the system asks for it. */
 :root {
   color-scheme: dark light;
@@ -13,6 +29,7 @@
   --accent-hover: #86efac;
   --on-accent: #171715;
   --chip: rgba(74, 222, 128, 0.10);
+  --chip-fg: #4ade80;
   --mark-opacity: 0.11;
 
   --serif: 'Instrument Serif', Georgia, 'Times New Roman', serif;
@@ -34,6 +51,7 @@
     --accent-hover: #166534;
     --on-accent: #ffffff;
     --chip: rgba(21, 128, 61, 0.08);
+    --chip-fg: #166534; /* darker than --accent, for contrast on the tint */
     --mark-opacity: 0.13;
   }
 }
