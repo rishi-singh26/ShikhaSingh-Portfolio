@@ -140,6 +140,6 @@
   outline-offset: 3px;
   border-radius: 6px;
 }
-.doc-wrap { margin-top: 8px; }
+.doc-wrap { margin-top: 8px; display: flex; flex-wrap: wrap; gap: 0 18px; }
 .card__doc { padding-top: 12px; border-top: 1px solid var(--border); }
 .extras .doc-pills { flex-direction: row; flex-wrap: wrap; gap: 10px; }
