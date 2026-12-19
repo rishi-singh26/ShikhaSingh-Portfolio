@@ -53,29 +53,6 @@ button.btn { border: 0; font-family: inherit; cursor: pointer; }
 .page + .page { margin-top: 40px; }
 .block + .block { margin-top: 40px; }
 
-/* Shown only while the selected resume version is being looked up */
-.resume-loading {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: var(--muted);
-  font-size: 14px;
-}
-.resume-loading::before {
-  content: '';
-  flex: none;
-  width: 14px;
-  height: 14px;
-  border: 2px solid var(--border-strong);
-  border-top-color: var(--fg);
-  border-radius: 50%;
-  animation: resume-spin .8s linear infinite;
-}
-@keyframes resume-spin { to { transform: rotate(360deg); } }
-@media (prefers-reduced-motion: reduce) {
-  .resume-loading::before { animation: none; }
-}
-
 /* ---------- Head ---------- */
 .resume-head {
   display: flex;
@@ -190,11 +167,7 @@ button.btn { border: 0; font-family: inherit; cursor: pointer; }
 @media (max-width: 720px) {
   .sheet { width: calc(100% - 40px); }
   .toolbar { padding: 32px 0 16px; }
-  /* Full-width row under the hint: status takes the free space (and wraps
-     if it must), the button keeps its size on the right */
-  .toolbar__actions { flex: 1 1 100%; justify-content: space-between; gap: 12px; }
-  .toolbar__actions .resume-loading { flex: 1 1 0; min-width: 0; font-size: 13px; line-height: 1.35; }
-  .toolbar__actions .btn { flex: none; margin-left: auto; }
+  .toolbar__actions { flex: 1 1 100%; justify-content: flex-end; }
   .paper { padding: 36px 20px; }
   .resume-name { font-size: 44px; }
   .resume-mark { width: 44px; height: 70px; }
@@ -237,8 +210,7 @@ button.btn { border: 0; font-family: inherit; cursor: pointer; }
   .skip-link,
   .site-header,
   .toolbar,
-  .resume-footer,
-  .resume-loading { display: none; }
+  .resume-footer { display: none; }
 
   .sheet { width: auto; max-width: none; }
 
