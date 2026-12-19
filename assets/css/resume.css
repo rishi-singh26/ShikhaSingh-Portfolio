@@ -165,10 +165,12 @@ button.btn { border: 0; font-family: inherit; cursor: pointer; }
 
 /* ---------- Narrow screens ---------- */
 @media (max-width: 720px) {
-  .sheet { width: calc(100% - 40px); }
-  .toolbar { padding: 32px 0 16px; }
+  .sheet { width: 100%; }
+  .toolbar { padding: 32px 20px 16px; }
   .toolbar__actions { flex: 1 1 100%; justify-content: flex-end; }
-  .paper { padding: 36px 20px; }
+  .resume-footer { padding-inline: 20px; }
+  /* Paper runs edge to edge: no outer gutter, no rounded corners, no side borders */
+  .paper { padding: 36px 20px; border-radius: 0; border-inline: 0; }
   .resume-name { font-size: 44px; }
   .resume-mark { width: 44px; height: 70px; }
 }
